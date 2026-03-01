@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雑炊ラジオ | Zousui Radio</title>
+    <meta name="description" content="雑炊ラジオ公式ウェブサイト。最新のYouTube配信とお便りコーナー。">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&family=Outfit:wght@300;500;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Decorators -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">雑炊ラジオ</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#youtube">YouTube</a></li>
+                <li><a href="#contact" class="btn-primary">お便り</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content reveal">
+                <h1 class="title">
+                    <span class="text-gradient">雑炊ラジオ</span>
+                </h1>
+                <p class="subtitle">心温まるトークで、あなたの日常にスパイスを。</p>
+                <p class="subtitle-secondary">
+                    一日を頑張ったときも、一日が楽しかったときも、<br>一日が上手く行かなかったときも、<br>その人生の一部となり新たな自分にしてくれる<br>その尊い一日をより色付いたものにするためのRadio
+                </p>
+                <div class="hero-actions">
+                    <a href="#youtube" class="btn-secondary">最新の配信をチェック</a>
+                    <a href="#contact" class="btn-primary">お便りを送る ✨</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <div class="glass-card hero-image-card">
+                    <img src="zousui.jpg" alt="Zousui Radio Top Image" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- YouTube Section -->
+        <section class="youtube-section" id="youtube">
+            <div class="section-header reveal">
+                <h2>YouTube <span class="text-gradient">Archive</span></h2>
+                <p>最新のエピソードや切り抜き動画をお届けします</p>
+            </div>
+
+            <div class="video-grid" style="display: flex; justify-content: center;">
+                <a href="https://www.youtube.com/@%E9%9B%91%E7%82%8ARadio" target="_blank" rel="noopener noreferrer"
+                    style="text-decoration: none; color: inherit; width: 100%; max-width: 500px;">
+                    <div class="glass-card video-card reveal"
+                        style="padding: 40px; text-align: center; border: 2px solid var(--accent-primary); transition: all 0.3s; cursor: pointer;">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="#f43f5e" stroke="none"
+                            style="margin-bottom: 24px;">
+                            <path
+                                d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                        </svg>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 8px;">雑炊Radio チャンネル</h3>
+                        <p style="color: var(--text-muted);">YouTubeで最新の動画や配信アーカイブをチェック！</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="channel-link reveal">
+                <a href="https://www.youtube.com/@%E9%9B%91%E7%82%8ARadio" target="_blank" rel="noopener noreferrer"
+                    class="btn-outline">
+                    チャンネル登録はこちら <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-header reveal">
+                <h2>お便り <span class="text-gradient">コーナー</span></h2>
+                <p>番組への感想、質問、ふつおた（普通のお便り）など何でもお待ちしています！</p>
+            </div>
+
+            <div class="glass-card form-container reveal">
+                <form action="https://formsubmit.co/eteruno.re@gmail.com" method="POST" id="contact-form">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="【雑炊ラジオ】新しいお便りが届きました！">
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- You can add a success page redirect URL here if desired -->
+                    <!-- <input type="hidden" name="_next" value="https://yourwebsite.com/thanks.html"> -->
+
+                    <div class="form-group">
+                        <label for="name">ラジオネーム</label>
+                        <input type="text" id="name" name="name" required placeholder="例：匿名希望の白菜">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">お便りの種類</label>
+                        <select id="topic" name="topic" required>
+                            <option value="ふつおた">ふつおた（普通のお便り）</option>
+                            <option value="番組の感想">番組の感想</option>
+                            <option value="質問・相談">質問・相談</option>
+                            <option value="その他">その他</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">メッセージ</label>
+                        <textarea id="message" name="message" rows="6" required
+                            placeholder="いつも楽しく拝聴しています！..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary submit-btn">
+                        <span>送信する</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">雑炊ラジオ</div>
+            <p>&copy; 2026 Zousui Radio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
